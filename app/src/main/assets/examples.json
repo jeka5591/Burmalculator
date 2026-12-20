@@ -1,0 +1,116 @@
+[
+  {
+    "name": "Шефбургер",
+    "cents": 890,
+    "source": "example",
+    "qty": 0
+  },
+  {
+    "name": "Чизбургер",
+    "cents": 590,
+    "source": "example",
+    "qty": 0
+  },
+  {
+    "name": "Двойной Шефбургер",
+    "cents": 1250,
+    "source": "example",
+    "qty": 0
+  },
+  {
+    "name": "Твистер Оригинальный",
+    "cents": 990,
+    "source": "example",
+    "qty": 0
+  },
+  {
+    "name": "Ай-Твистер",
+    "cents": 550,
+    "source": "example",
+    "qty": 0
+  },
+  {
+    "name": "Боксмастер",
+    "cents": 1190,
+    "source": "example",
+    "qty": 0
+  },
+  {
+    "name": "Крылышки, 3 шт.",
+    "cents": 650,
+    "source": "example",
+    "qty": 0
+  },
+  {
+    "name": "Стрипсы, 3 шт.",
+    "cents": 730,
+    "source": "example",
+    "qty": 0
+  },
+  {
+    "name": "Ножки, 2 шт.",
+    "cents": 790,
+    "source": "example",
+    "qty": 0
+  },
+  {
+    "name": "Баскет Дуэт",
+    "cents": 2490,
+    "source": "example",
+    "qty": 0
+  },
+  {
+    "name": "Наггетсы, 6 шт.",
+    "cents": 590,
+    "source": "example",
+    "qty": 0
+  },
+  {
+    "name": "Картофель фри, стандартный",
+    "cents": 450,
+    "source": "example",
+    "qty": 0
+  },
+  {
+    "name": "Картофель по-деревенски",
+    "cents": 530,
+    "source": "example",
+    "qty": 0
+  },
+  {
+    "name": "Сырный соус",
+    "cents": 150,
+    "source": "example",
+    "qty": 0
+  },
+  {
+    "name": "Кетчуп",
+    "cents": 150,
+    "source": "example",
+    "qty": 0
+  },
+  {
+    "name": "Лимонад, 0,4 л",
+    "cents": 390,
+    "source": "example",
+    "qty": 0
+  },
+  {
+    "name": "Американо",
+    "cents": 350,
+    "source": "example",
+    "qty": 0
+  },
+  {
+    "name": "Капучино",
+    "cents": 490,
+    "source": "example",
+    "qty": 0
+  },
+  {
+    "name": "Мороженое Рожок",
+    "cents": 250,
+    "source": "example",
+    "qty": 0
+  }
+]

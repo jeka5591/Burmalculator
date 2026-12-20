@@ -1,0 +1,9 @@
+<resources>
+    <string name="close">Закрыть</string>
+    <string name="collect">Забрать цены</string>
+    <string name="help">Откройте меню на kfc.by, выберите ресторан и нажмите «Забрать цены». Входить в аккаунт не нужно.</string>
+    <string name="unavailable">Сайт недоступен. Проверьте интернет или закройте окно и укажите цены вручную.</string>
+    <string name="missing">Цены не найдены. Откройте раздел с блюдами и ценами или внесите их вручную в приложении.</string>
+    <string name="renderer_error">Сбой Android System WebView. Попробуйте открыть экран ещё раз. Если ошибка повторится, обновите WebView.</string>
+    <string name="retry">Повторить</string>
+</resources>
