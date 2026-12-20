@@ -2,7 +2,7 @@
 
 Калькулятор для Android 8.0+ с отдельной сметой заказа KFC Беларусь. Для импорта с сайта требуется актуальный Android System WebView. Приложение на русском, без регистрации.
 
-[Скачать APK для Android](https://github.com/jeka5591/Burmalculator/releases/download/v1.0.0-beta.1/Burmaldaculator-1.0.apk) · [Описание сборки](https://github.com/jeka5591/Burmalculator/releases/tag/v1.0.0-beta.1)
+[Скачать APK для Android](https://raw.githubusercontent.com/jeka5591/Burmalculator/v1.0.0-beta.1/downloads/Burmaldaculator-1.0.apk) · [Описание сборки](https://github.com/jeka5591/Burmalculator/releases/tag/v1.0.0-beta.1)
 
 **Тестовая версия.** Встроенные цены примерные. Импорт с kfc.by проверен на тестовой странице. Перед расчётом сверьте цены с меню своего ресторана.
 
